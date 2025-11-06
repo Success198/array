@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//    //  1   Create an array of 10 numbers. Use the .map() method to return a new array where each 
+// number is doubled.
+let digit = [22, 22, 5, 76, 53, 8, 63, 67, 89, 13];
+let position = digit.map((x) => x * 2);
+console.log(position);
+
+
+
+
+
+// 2 Given an array of student scores: [45, 67, 89, 34, 90, 76, 54], use the .filter() method to return 
+// only scores greater than 60.
+let studentScores = [45, 67, 89, 34, 90, 76, 54];
+let response = studentScores.filter(x => x > 60);
+console.log(response);
+
+
+
+// 3 Use the .reduce() method on the same scores array to calculate the total sum of scores.
+let sameScores = [45, 67, 89, 34, 90, 76, 54];
+let scores = sameScores.reduce((sum, score) => sum + score, 0);
+console.log(scores);
+
+
+
+
+// 4 Create an array of fruits: ['apple', 'banana', 'mango', 'orange', 'pear']. Use the .slice() method to 
+// get only the first 3 fruits.
+let fruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+console.log(fruits.slice(0, 3));
+
+
+
+
+
+// 5 Use the .splice() method on the fruits array to remove 'mango' and insert 'grapes' instead. 
+let fruit = ['apple', 'banana', 'mango', 'orange', 'pear'];
+fruit[2] = "grapes"
+console.log(fruit)
+
+
+
+
+
+// 6 Use the .find() method to get the first student score greater than 80 from the scores array.
+let arr = [45, 67, 89, 34, 90, 76, 54];
+let studentScore = arr.find(x => x > 80);
+console.log(studentScore);
+
+
+
+
+
+// 7 Use the .forEach() method to print each fruit in uppercase.
+let eachFruit = ["mango", "orange", "banana", "apple"];
+let print = fruits.forEach(function(eachFruit) {
+    console.log(eachFruit.toUpperCase());
+});
+
+
+
+
+// 8 Given an array of names: ['John', 'Jane', 'Mark', 'Mary'], use .includes() to check if 'Mark' exists 
+// in the array.
+let name = ['John', 'Jane', 'Mark', 'Mary']
+let check = name.includes('Mark');
+console.log(check);
+
+
+
+
+// 9 Use the .sort() method to sort the numbers array from smallest to largest.
+let number = [32, 5, 77, 84, 23, 45];
+let methodToSort = number.sort(function(a, b) {
+    return a - b});
+    console.log('methodToSort');
+
+
+
+
+// 10 Combine two arrays ['red', 'blue'] and ['green', 'yellow'] using .concat().
+let c = ['red', 'blue'];
+let d = ['green', 'yellow'];
+let cd = c.concat(d);
+console.log(cd);
+
+
+
+
+
+
+
+
+
+
+
+
+// Test your understanding of conditional statements in JavaScript — if, else if, else, switch, and 
+// ternary (? :) operators.
+// Part A – If and Else
+// 1. Write a program that checks if a number is positive, negative, or zero.
+let a = 7;
+
+if (a >= 1) {
+    console.log("positive");
+} else if (a <= -1) {
+    console.log("negative");
+} else {
+    console.log(0);
+}
+
+// 2. Ask the user for their age and:
+// o If age is less than 18 → print "You are a minor."
+// o If age is between 18 and 59 → print "You are an adult."
+// o Otherwise → print "You are a senior citizen."
+
+let user = 60
+if (user < 18) {
+    console.log("You are a minor");
+} else if (user <= 59) {
+    console.log("You are an adult");
+} else {
+    console.log("You are a senior citizen");
+};
+
+// 3. Create a program that checks whether a number is even or odd.
+// Part B – If...Else If Ladder
+let p = 0;
+if (p % 2 == 0) {
+    console.log("even nunmber");
+} else {
+    console.log("odd number");
+};
+
+
+// 4. Write a program that assigns a grade based on score:
+// o 90–100 → “A”
+// o 80–89 → “B”
+// o 70–79 → “C”
+// o 60–69 → “D”
+// Below 60 → “F”
+let grade = 59;
+if (grade >= 90) {
+    console.log("A"); 
+} else if(grade >= 80) {
+    console.log("B");
+}  else if(grade >= 70) {
+    console.log("C");
+}  else if(grade >= 60) {
+    console.log("D");
+} else {
+    console.log("F")
+}
+
+// Part C – Switch Statement
+// 5. Use a switch statement to print the day of the week based on a number (1–7).
+// Example: 1 → Monday, 7 → Sunday.
+let aNumber = 10;
+let aName;
+
+switch (aNumber) {
+   case 1: 
+   aName = "Monday";
+   break;
+
+   case 2: 
+   aName = "Tuesday";
+   break;
+
+   case 3: 
+   aName = "Wednesday";
+   break;
+
+   case 4: 
+   aName = "Thursday";
+   break;
+
+   case 5: 
+   aName = "Friay";
+   break;
+
+   case 6: 
+   aName = "Saturday";
+   break;
+
+   case 7: 
+   aName = "Sunday";
+   break;
+   default:
+    aName = "Invalid day!";
+}
+console.log(aName);
+
+
+
+
+// 6. Create a program that takes a fruit name and prints:
+// o "Apple is red"
+// o "Banana is yellow"
+// o "Orange is orange"
+// o "Unknown fruit" if it’s not listed.
+let aFruit = "Banana";
+
+switch (aFruit) {
+    case "Apple": 
+    console.log("Apple is Red");
+    break; 
+
+    case "Banana": 
+    console.log("Banana is Yellow");
+    break; 
+
+    case "Orange": 
+    console.log("Orange is Orange");
+    break; 
+    default:
+        console.log("unknown fruit");
+};
+
+
+
+// Part D – Ternary Operator
+// 7. Use a ternary operator to check:
+// o If a number is greater than 10 → print "Big number"
+// o Else → print "Small number"
+let fig = 10;
+let figr = fig > 10 ? "Big number" : "Small number";
+console.log(figr);
+
+
+
+
+// 8. Write a ternary that checks if a year is leap year or not.
+// (Hint: leap year if divisible by 4 and not by 100, unless also divisible by 400)
+let year = 366;
+let outcome = year < 366 ?  "not leap year" : "leap year";
+console.log(outcome);
+
+// Part E
+// 9. Write a small ATM simulation:
+// o If balance >= amount, print "Withdrawal successful!"
+// o Else → "Insufficient funds!"
+let balance = 300;
+let amount = balance >= 50 ? "Withdrawal Successful !" : "Insufficient funds !";
+console.log(amount);
+
+
+// 10. Use a switch to simulate traffic light behavior:
+// • "red" → "Stop"
+// • "yellow" → "Get ready"
+// • "green" → "Go"
+// • Default → "Invalid color"
+let light = "Red";
+
+switch (light) {
+    case"Red":
+    console.log("stop");
+    break;
+
+    case"Yellow":
+    console.log("Get ready");
+    break;
+
+
+    case"Green":
+    console.log("Go");
+    break;
+    default: 
+    console.log("Invalid color");
+
+    
+};
+
+
+
+
+// Submission Instructions:
+// Host your assignment on GitHub and submit the link on the port
+
+
+
+// Assignment: JavaScript Conditions, If–Else, Switch & 
+// Ternary Operator
+    </script>
+</body>
+</html>
+
+
+
